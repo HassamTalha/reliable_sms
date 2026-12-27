@@ -7,6 +7,11 @@ topics:
   - sms
   - android
   - telephony
+screenshots:
+  - description: Send a text from Flutter and know what really happened to it.
+    path: doc/banner.webp
+  - description: One text is delivered. The next one waits until airplane mode is off.
+    path: doc/demo.gif
 
 environment:
   sdk: ^3.12.0
