@@ -1,0 +1,10 @@
+.DS_Store
+.dart_tool/
+.flutter-plugins-dependencies
+.idea/
+*.iml
+build/
+/pubspec.lock
+local.properties
+.gradle/
+.kotlin/

@@ -1,0 +1,5 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.SEND_SMS" />
+    <!-- Tablets without a SIM card may install the app too. ReliableSms.canSend tells them apart. -->
+    <uses-feature android:name="android.hardware.telephony" android:required="false" />
+</manifest>

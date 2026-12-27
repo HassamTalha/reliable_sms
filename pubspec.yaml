@@ -1,0 +1,29 @@
+name: reliable_sms
+description: Send text messages from Android and know what really happened to them. Sent and delivered reports, SIM choice, clear errors, and it works without a screen.
+version: 1.0.0
+repository: https://github.com/HassamTalha/reliable_sms
+issue_tracker: https://github.com/HassamTalha/reliable_sms/issues
+topics:
+  - sms
+  - android
+  - telephony
+
+environment:
+  sdk: ^3.12.0
+  flutter: ">=3.44.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.hassamtalha.reliable_sms
+        pluginClass: ReliableSmsPlugin
